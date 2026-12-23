@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 업무 자동화 구축 | 패씨LAB</title>
-<meta name="description" content="직원 한 명 쓰는 돈 연 3,107만 원(2026 최저임금 수준). 그 일을 AI로 돌리면 세팅 50~100만 원, 월 33~55만 원부터. 문의 응대·콘텐츠 발행·정부지원사업 공고 감시를 대표가 직접 세팅하고 매달 유지보수합니다.">
+<title>AI 업무 자동화 구축 · 1분 무료 진단 | 패씨LAB</title>
+<meta name="description" content="직원 한 명 쓰는 돈 연 3,107만 원(2026 최저임금 수준). 1분 무료 진단으로 우리 회사 반복업무의 절감 시간과 인건비 환산 절감액을 확인하세요. 세팅 50~100만 원 · 월 33~55만 원부터. 문의 응대·콘텐츠 발행·정부지원사업 공고 감시를 대표가 직접 세팅하고 매달 유지보수합니다.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://serve.aicontentlab.kr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="패씨LAB">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="AI 업무 자동화 구축 | 패씨LAB">
-<meta property="og:description" content="직원 한 명 쓰는 돈 연 3,107만 원. 그 일을 AI로 돌리면 월 33만 원부터. 세팅 50~100만 원 · 월 유지보수 33~55만 원(VAT 별도).">
+<meta property="og:title" content="AI 업무 자동화 구축 · 1분 무료 진단 | 패씨LAB">
+<meta property="og:description" content="1분 무료 진단으로 우리 회사 반복업무의 절감 시간·절감액·추천 패키지를 확인하세요. 세팅 50~100만 원 · 월 유지보수 33~55만 원(VAT 별도).">
 <meta property="og:url" content="https://serve.aicontentlab.kr/">
 <meta property="og:image" content="https://serve.aicontentlab.kr/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI 업무 자동화 구축 | 패씨LAB">
-<meta name="twitter:description" content="직원 한 명 쓰는 돈 연 3,107만 원. 그 일을 AI로 돌리면 월 33만 원부터.">
+<meta name="twitter:title" content="AI 업무 자동화 구축 · 1분 무료 진단 | 패씨LAB">
+<meta name="twitter:description" content="1분 무료 진단으로 우리 회사 반복업무의 절감 시간과 인건비 환산 절감액을 확인하세요. 세팅 50~100만 원 · 월 33~55만 원부터.">
 <meta name="twitter:image" content="https://serve.aicontentlab.kr/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23111110'/%3E%3Crect x='43' y='11' width='10' height='10' fill='%23E23D28'/%3E%3Ctext x='9' y='47' font-family='sans-serif' font-size='34' font-weight='900' fill='%23ffffff'%3E%ED%8C%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -36,7 +36,7 @@
   --radius:3px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:102px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px;line-height:1.65;letter-spacing:-0.012em;word-break:keep-all;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,p,dl,dd,dt,ol,ul{margin:0;padding:0}
@@ -47,7 +47,13 @@ button,input{font:inherit;color:inherit}
 @media(min-width:768px){.wrap{padding:0 40px}}
 
 /* ---------- header ---------- */
-.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:saturate(1.2) blur(8px);border-bottom:none}
+.tabs{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs-in{display:flex;align-items:stretch;height:40px;gap:24px;overflow-x:auto;scrollbar-width:none}
+.tabs-in::-webkit-scrollbar{display:none}
+.tab{display:inline-flex;align-items:center;font-size:13px;font-weight:700;letter-spacing:-.02em;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 1px;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab.is-active{color:var(--ink);border-bottom-color:var(--red)}
 .head-in{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
 .brand{display:flex;align-items:baseline;gap:8px;font-weight:900;letter-spacing:-0.045em;font-size:19px;line-height:1}
 .brand-dot{display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;margin-left:2px;transform:translateY(-1px)}
@@ -61,7 +67,9 @@ button,input{font:inherit;color:inherit}
   .brand-sub{display:inline}
   .nav{display:flex}
   .head-in{height:64px}
-  html{scroll-padding-top:72px}
+  .tabs-in{height:44px;gap:30px}
+  .tab{font-size:14px}
+  html{scroll-padding-top:112px}
 }
 
 /* ---------- shared ---------- */
@@ -127,7 +135,79 @@ h1 .hl{background-image:linear-gradient(transparent 64%, #F6C7BF 64%)}
 .rc-price strong{font-weight:800}
 @media(min-width:900px){.rc-row dd{font-size:24px}.rc-total dd{font-size:38px}}
 
-/* ---------- 01 night ---------- */
+/* ---------- 01 diagnose ---------- */
+.diag{background:var(--soft);border-top:1px solid var(--line)}
+.diag .sec-head{margin-bottom:30px}
+@media(min-width:768px){.diag .sec-head{margin-bottom:44px}}
+.diag .lead strong{color:var(--ink);font-weight:800}
+.diag-box{background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);padding:22px 18px 24px;max-width:900px;scroll-margin-top:106px}
+@media(min-width:768px){.diag-box{padding:30px 34px 32px}}
+.diag-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.diag-step-label{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--red);font-variant-numeric:tabular-nums}
+.diag-prog{display:flex;gap:4px;width:96px;flex:0 0 auto}
+.diag-prog i{flex:1;height:3px;background:#E4E0D7}
+.diag-prog i.on{background:var(--ink)}
+.diag-step[hidden],.diag-result[hidden]{display:none}
+.diag-q{font-size:clamp(1.3rem,4.8vw,1.65rem);font-weight:800;letter-spacing:-.045em;line-height:1.3}
+.diag-q:focus,.dr-title:focus{outline:none}
+.diag-hint{margin-top:6px;font-size:13.5px;color:var(--muted);line-height:1.55}
+.opts{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+@media(min-width:680px){.opts.cols2{grid-template-columns:1fr 1fr}}
+.opt{position:relative;display:block;padding:13px 44px 13px 15px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);cursor:pointer;transition:border-color .15s,box-shadow .15s,background .15s;user-select:none}
+.opt:hover{border-color:var(--ink)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.opt-t{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.025em;line-height:1.4}
+.opt-d{display:block;margin-top:2px;font-size:12.5px;font-weight:500;color:var(--muted);line-height:1.5;letter-spacing:-.005em}
+.opt .tick{position:absolute;right:14px;top:15px;width:17px;height:17px;border:1.5px solid #BDB7AC;border-radius:50%;background:#fff;transition:background .15s,border-color .15s}
+.opt.multi .tick{border-radius:2px}
+.opt input:checked ~ .tick{background:var(--red);border-color:var(--red)}
+.opt input:checked ~ .tick::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.opt:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt:has(input:focus-visible){outline:2px solid var(--red);outline-offset:2px}
+.diag-sub{margin-top:20px}
+.diag-sub + .diag-sub{margin-top:22px}
+.diag-sub-l{font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink2)}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
+.seg .opt{padding:11px 2px;text-align:center}
+.seg .opt-t{font-size:14px;letter-spacing:-.02em}
+.seg .tick{display:none}
+.seg .opt:has(input:checked){background:var(--ink);color:#fff}
+.diag-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}
+.diag-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--radius);background:var(--ink);color:#fff;border:1.5px solid var(--ink);font-weight:700;font-size:15.5px;letter-spacing:-.02em;cursor:pointer;transition:background .18s,border-color .18s}
+.diag-btn:hover:not(:disabled){background:var(--red);border-color:var(--red)}
+.diag-btn:disabled{opacity:.3;cursor:not-allowed}
+.diag-btn:focus-visible,.diag-back:focus-visible,.dr-reset:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.diag-back,.dr-reset{background:none;border:none;padding:10px 2px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.diag-back:hover,.dr-reset:hover{color:var(--ink)}
+.dr-k{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--red)}
+.dr-cond{margin-top:8px;font-size:13px;font-weight:600;color:var(--muted);line-height:1.6}
+.dr-title{margin-top:6px;font-size:clamp(1.5rem,5vw,2.2rem);font-weight:800;letter-spacing:-.045em;line-height:1.28}
+.dr-title em{font-style:normal;color:var(--red);font-variant-numeric:tabular-nums}
+.dr-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:22px;border-top:1.5px solid var(--ink);border-left:1px solid var(--line)}
+.dr-grid>div{padding:13px 13px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.dr-grid dt{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.01em}
+.dr-grid dd{margin-top:3px;font-size:23px;font-weight:800;letter-spacing:-.045em;line-height:1.25;font-variant-numeric:tabular-nums}
+.dr-grid small{display:block;margin-top:4px;font-size:11.5px;line-height:1.5;color:var(--muted);letter-spacing:-.005em}
+.dr-grid .accent dd{color:var(--red)}
+@media(min-width:760px){.dr-grid{grid-template-columns:repeat(4,1fr)}.dr-grid dd{font-size:25px}}
+.dr-pkg{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.dr-pkg-t{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+.dr-pkg ul{margin-top:9px;display:grid;gap:5px}
+.dr-pkg li{position:relative;padding-left:15px;font-size:14px;line-height:1.6;color:var(--ink2);font-weight:600;letter-spacing:-.015em}
+.dr-pkg li::before{content:"";position:absolute;left:1px;top:8px;width:6px;height:6px;background:var(--red)}
+.dr-first{margin-top:12px;font-size:13.5px;line-height:1.6;font-weight:700;color:var(--ink)}
+.dr-net{margin-top:14px;padding:11px 14px;background:var(--soft);font-size:13.5px;line-height:1.65;color:var(--ink2)}
+.dr-net strong{color:var(--ink);font-weight:800}
+.dr-net.warn{border-left:3px solid var(--red)}
+.dr-cta{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:20px}
+@media(min-width:620px){.dr-cta{flex-direction:row;align-items:center;flex-wrap:wrap}}
+.dr-cta .btn{width:100%}
+@media(min-width:620px){.dr-cta .btn{width:auto}}
+.dr-cta .dr-reset{text-align:center}
+.dr-note{margin-top:12px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.diag-box .fine{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+
+/* ---------- 02 night ---------- */
 .night{border-top:1px solid var(--line)}
 .night-list{display:grid;grid-template-columns:1fr;border-top:1.5px solid var(--ink)}
 @media(min-width:760px){.night-list{grid-template-columns:1fr 1fr;column-gap:48px}}
@@ -137,7 +217,7 @@ h1 .hl{background-image:linear-gradient(transparent 64%, #F6C7BF 64%)}
 .night-end{margin-top:26px;font-size:15.5px;line-height:1.75;color:var(--ink2);max-width:720px}
 .night-end strong{color:var(--ink);font-weight:800}
 
-/* ---------- 02 compare ---------- */
+/* ---------- 03 compare ---------- */
 .compare{background:var(--soft)}
 .cmp{border-top:2px solid var(--ink);background:#fff}
 .cmp-head{display:none}
@@ -163,7 +243,7 @@ h1 .hl{background-image:linear-gradient(transparent 64%, #F6C7BF 64%)}
 .cmp-notes .market{border-left:3px solid var(--red);padding:2px 0 2px 16px;font-size:15px;line-height:1.7;color:var(--ink);font-weight:600}
 .cmp-notes .market span{display:block;font-weight:500;font-size:13.5px;color:var(--ink2);margin-top:4px}
 
-/* ---------- 03 services ---------- */
+/* ---------- 04 services ---------- */
 .svc-grid{display:grid;grid-template-columns:1fr;gap:0 44px;border-top:1.5px solid var(--ink)}
 @media(min-width:760px){.svc-grid{grid-template-columns:1fr 1fr}}
 .svc{padding:24px 0 26px;border-bottom:1px solid var(--line)}
@@ -173,7 +253,7 @@ h1 .hl{background-image:linear-gradient(transparent 64%, #F6C7BF 64%)}
 .svc .tag{margin-top:12px;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.01em}
 @media(min-width:760px){.svc{padding:28px 0 30px}.svc h3{font-size:23px}}
 
-/* ---------- 04 cases ---------- */
+/* ---------- 05 cases ---------- */
 .cases{background:var(--ink);color:#F5F2EB}
 .cases .kicker{color:#9B958A}
 .cases .kicker span{color:#FF6F59}
@@ -189,7 +269,7 @@ h1 .hl{background-image:linear-gradient(transparent 64%, #F6C7BF 64%)}
 .case-note strong{color:#fff;border-bottom:2px solid #FF6F59;padding-bottom:1px}
 @media(min-width:760px){.case-grid h3{font-size:23px}}
 
-/* ---------- 05 calculator ---------- */
+/* ---------- 06 calculator ---------- */
 .calc{background:var(--soft)}
 .calc-grid{display:grid;grid-template-columns:1fr;gap:32px}
 @media(min-width:860px){.calc-grid{grid-template-columns:.92fr 1.08fr;gap:64px;align-items:start}}
@@ -216,7 +296,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 .co-sub{margin-top:10px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
 .calc .fine{margin-top:24px;max-width:820px}
 
-/* ---------- 06 process ---------- */
+/* ---------- 07 process ---------- */
 .process-grid{display:grid;grid-template-columns:1fr;border-top:1.5px solid var(--ink)}
 @media(min-width:820px){.process-grid{grid-template-columns:repeat(4,1fr);column-gap:32px}}
 .step{padding:22px 0 24px;border-bottom:1px solid var(--line)}
@@ -226,7 +306,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 .step .t{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 @media(min-width:820px){.step{padding:26px 0 28px}}
 
-/* ---------- 07 faq ---------- */
+/* ---------- 08 faq ---------- */
 .faq{border-top:1px solid var(--line)}
 .faq-list{border-top:1.5px solid var(--ink);max-width:860px}
 .faq details{border-bottom:1px solid var(--line)}
@@ -238,7 +318,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 .faq .a{padding:0 0 22px;font-size:15px;line-height:1.78;color:var(--ink2);max-width:740px}
 @media(min-width:768px){.faq summary{font-size:18px;padding:24px 44px 24px 0}.faq .a{font-size:15.5px}}
 
-/* ---------- 08 contact ---------- */
+/* ---------- 09 contact ---------- */
 .contact{border-top:1px solid var(--line);padding-bottom:72px}
 @media(min-width:768px){.contact{padding-bottom:112px}}
 .contact h2{font-size:clamp(1.9rem,6.4vw,3.9rem)}
@@ -313,7 +393,8 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
         {"@type":"Question","name":"수정 요청은 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"카카오톡·문자·메일 중 편한 곳으로 보내주시면 영업일 기준 1~2일 안에 처리합니다. 문구·일정 수정처럼 가벼운 요청은 월 유지보수 안에서 수시로 받습니다."}},
         {"@type":"Question","name":"사내 데이터·보안은 어떻게 관리하나요?","acceptedAnswer":{"@type":"Answer","text":"계정과 API 키는 고객 명의로 만듭니다. 패씨LAB은 업무에 필요한 최소한의 권한만 받고 작업이 끝나면 인계합니다. 고객 데이터는 맡으신 업무를 처리하는 데만 씁니다."}},
         {"@type":"Question","name":"계약·세금계산서 되나요?","acceptedAnswer":{"@type":"Answer","text":"사업자등록번호 429-23-01820으로 세금계산서를 발행합니다. 계약은 세팅 1회와 월 유지보수 구조의 간단한 용역계약서로 진행합니다."}},
-        {"@type":"Question","name":"어떤 업무부터 맡겨야 하나요?","acceptedAnswer":{"@type":"Answer","text":"매주 반복되고, 정해진 형식이 있고, 시간이 아깝게 느껴지는 것부터 시작합니다. 상담에서 하나만 고르고 48시간 시범 제작으로 먼저 결과를 보여드립니다."}}
+        {"@type":"Question","name":"어떤 업무부터 맡겨야 하나요?","acceptedAnswer":{"@type":"Answer","text":"매주 반복되고, 정해진 형식이 있고, 시간이 아깝게 느껴지는 것부터 시작합니다. 상담에서 하나만 고르고 48시간 시범 제작으로 먼저 결과를 보여드립니다."}},
+        {"@type":"Question","name":"무료 진단 숫자는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"선택한 반복업무의 월 총 투입 시간에 업무별 자동화 가능 비중(CS·문의 65%, 주문·정산 60%, 문서 60%, SNS·체험단 75%, 고객 DB 70%)을 곱해 절감 시간을 계산합니다. 금액은 2026년 최저임금 시급 10,320원에 사업주 부담·퇴직금 19.86%를 더한 시간당 12,370원으로 환산한 보수적 숫자이며, 실제 절감 폭은 상담에서 다시 확인합니다."}}
       ]
     }
   ]
@@ -330,13 +411,20 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
       <span class="brand-sub">AI 업무 자동화</span>
     </a>
     <nav class="nav" aria-label="섹션 이동">
+      <a href="#diagnose">무료 진단</a>
       <a href="#compare">비용 비교</a>
       <a href="#services">해드리는 일</a>
       <a href="#cases">실제 사례</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="head-cta" href="#contact">무료 검토</a>
+    <a class="head-cta" href="#diagnose">무료 진단</a>
   </div>
+  <nav class="tabs" aria-label="서비스 전환">
+    <div class="wrap tabs-in">
+      <a class="tab is-active" href="./" aria-current="page">AI 업무자동화</a>
+      <a class="tab" href="consult/">정부지원·기업인증 자문</a>
+    </div>
+  </nav>
 </header>
 
 <main id="top">
@@ -371,7 +459,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 
     <div class="hero-foot">
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#contact">무료로 내 업무 하나 검토받기 <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-primary" href="#diagnose">1분 무료 진단 받아보기 <span class="arr" aria-hidden="true">→</span></a>
         <a class="link-under" href="#calc">우리 회사 숫자로 계산해 보기 ↓</a>
       </div>
       <p class="fine hero-fine">월급 216만 원(2026 최저임금 월 환산 215.7만 원 수준)에 사업주 부담 4대보험·임금채권부담금 11.53%, 퇴직금 8.33%를 더한 가정입니다. 실제 비용은 임금·업종·근로형태에 따라 다릅니다.</p>
@@ -379,11 +467,130 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
   </div>
 </section>
 
-<!-- ================= 01 NIGHT ================= -->
+<!-- ================= 01 DIAGNOSE ================= -->
+<section class="diag" id="diagnose" aria-labelledby="diag-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span>01</span> 1분 무료 진단</p>
+      <h2 id="diag-title">우리 회사 반복업무,<br>돈으로 바꾸면 얼마인지.</h2>
+      <p class="lead">업종과 반복업무, 투입 인원·시간만 고르면 끝입니다. 연락처 없이 바로 <strong>월 예상 절감 시간</strong>과 <strong>인건비 환산 절감액</strong>, <strong>추천 패키지</strong>를 보여드립니다.</p>
+    </div>
+
+    <div class="diag-box" id="diagBox">
+      <div class="diag-top">
+        <span class="diag-step-label" id="diagStepLabel">STEP 1 / 3 · 업종</span>
+        <span class="diag-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="diag-step" data-step="1">
+        <h3 class="diag-q" id="diagQ1">1. 어떤 업종이신가요?</h3>
+        <p class="diag-hint">하나를 선택하면 다음으로 넘어갑니다.</p>
+        <div class="opts cols2" role="radiogroup" aria-labelledby="diagQ1">
+          <label class="opt"><input type="radio" name="industry" value="retail"><span class="opt-t">쇼핑몰 · 유통</span><span class="opt-d">온라인몰, 도매, 판매대행</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt"><input type="radio" name="industry" value="edu"><span class="opt-t">학원 · 교육</span><span class="opt-d">학원, 교습소, 방과후, 과외</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt"><input type="radio" name="industry" value="beauty"><span class="opt-t">병원 · 뷰티</span><span class="opt-d">의원, 한의원, 피부·미용, 네일</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt"><input type="radio" name="industry" value="mfg"><span class="opt-t">제조 · 서비스</span><span class="opt-d">공장, 시공, 시설·방문 서비스</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt"><input type="radio" name="industry" value="solo"><span class="opt-t">1인 · 소기업</span><span class="opt-d">그 외 소상공인·프리랜서</span><i class="tick" aria-hidden="true"></i></label>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="diag-step" data-step="2" hidden>
+        <h3 class="diag-q" id="diagQ2">2. 가장 시간이 많이 드는 반복업무는?</h3>
+        <p class="diag-hint">여러 개 선택할 수 있습니다. <span id="diagTaskCount"></span></p>
+        <div class="opts cols2" role="group" aria-labelledby="diagQ2">
+          <label class="opt multi"><input type="checkbox" name="task" value="cs"><span class="opt-t">CS · 문의 응대</span><span class="opt-d">인스타 DM, 전화·문자, 폼 문의 답장</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt multi"><input type="checkbox" name="task" value="order"><span class="opt-t">주문 · 송장 · 정산</span><span class="opt-d">주문 취합, 발주, 송장 입력, 매출 정산</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt multi"><input type="checkbox" name="task" value="doc"><span class="opt-t">문서 · 견적서 · 보고서</span><span class="opt-d">견적서, 제안서, 수행계획서, 주간 보고</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt multi"><input type="checkbox" name="task" value="sns"><span class="opt-t">SNS · 블로그 · 체험단</span><span class="opt-d">블로그·쇼츠 발행, 체험단 응모·리뷰 관리</span><i class="tick" aria-hidden="true"></i></label>
+          <label class="opt multi"><input type="checkbox" name="task" value="db"><span class="opt-t">고객 DB 관리</span><span class="opt-d">고객 목록 정리, 예약 리마인드, 후기 요청</span><i class="tick" aria-hidden="true"></i></label>
+        </div>
+        <div class="diag-nav">
+          <button type="button" class="diag-back" data-back>← 이전</button>
+          <button type="button" class="diag-btn" id="diagNext2" disabled>다음 <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="diag-step" data-step="3" hidden>
+        <h3 class="diag-q" id="diagQ3">3. 이 업무에 한 달에 얼마나 들어가나요?</h3>
+        <p class="diag-hint">인원과 1명당 월 투입 시간을 고르세요.</p>
+        <div class="diag-sub">
+          <p class="diag-sub-l">이 업무에 붙는 인원</p>
+          <div class="seg" role="radiogroup" aria-label="이 업무에 붙는 인원">
+            <label class="opt"><input type="radio" name="people" value="1"><span class="opt-t">1명</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="people" value="2"><span class="opt-t">2명</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="people" value="3"><span class="opt-t">3명</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="people" value="4"><span class="opt-t">4명</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="people" value="5"><span class="opt-t">5명 이상</span><i class="tick" aria-hidden="true"></i></label>
+          </div>
+        </div>
+        <div class="diag-sub">
+          <p class="diag-sub-l">1명당 한 달 투입 시간</p>
+          <div class="opts" role="radiogroup" aria-label="1명당 한 달 투입 시간">
+            <label class="opt"><input type="radio" name="hours" value="h3"><span class="opt-t">월 5시간 미만</span><span class="opt-d">하루 15분 미만</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="hours" value="h75"><span class="opt-t">월 5~10시간</span><span class="opt-d">하루 15~30분 정도</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="hours" value="h15"><span class="opt-t">월 10~20시간</span><span class="opt-d">하루 30분~1시간 정도</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="hours" value="h30"><span class="opt-t">월 20~40시간</span><span class="opt-d">하루 1~2시간 정도</span><i class="tick" aria-hidden="true"></i></label>
+            <label class="opt"><input type="radio" name="hours" value="h45"><span class="opt-t">월 40시간 이상</span><span class="opt-d">하루 2시간 이상</span><i class="tick" aria-hidden="true"></i></label>
+          </div>
+        </div>
+        <div class="diag-nav">
+          <button type="button" class="diag-back" data-back>← 이전</button>
+          <button type="button" class="diag-btn" id="diagNext3" disabled>진단 결과 보기 <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div class="diag-result" id="diagResult" hidden>
+        <p class="dr-cond" id="drCond"></p>
+        <h3 class="dr-title" id="drTitle" tabindex="-1">월 <em id="drTitleHours">0시간</em>, 연 <em id="drTitleWon">0만 원</em>을 아낄 수 있습니다.</h3>
+        <dl class="dr-grid">
+          <div>
+            <dt>월 총 투입 시간</dt>
+            <dd id="drInput">-</dd>
+            <small id="drInputSub"></small>
+          </div>
+          <div>
+            <dt>월 예상 절감 시간</dt>
+            <dd id="drSaveHours">-</dd>
+            <small id="drRateSub"></small>
+          </div>
+          <div class="accent">
+            <dt>인건비 환산 절감액</dt>
+            <dd id="drMonthWon">-</dd>
+            <small id="drWonSub"></small>
+          </div>
+          <div class="accent">
+            <dt>추천 AI 자동화 패키지</dt>
+            <dd id="drPkgName">-</dd>
+            <small id="drPkgSub"></small>
+          </div>
+        </dl>
+        <div class="dr-pkg">
+          <p class="dr-pkg-t">패키지 포함 범위</p>
+          <ul id="drItems"></ul>
+          <p class="dr-first" id="drFirst"></p>
+        </div>
+        <p class="dr-net" id="drNet"></p>
+        <div class="dr-cta">
+          <a class="btn btn-red" id="drForm" href="https://docs.google.com/forms/d/e/1FAIpQLSd9ZyD8atZYLKuQ9jNUyXZF4JFSNT5Oijj3bscZcRc-Y0d3xg/viewform" target="_blank" rel="noopener">이 결과로 무료 상담 신청하기 <span class="arr" aria-hidden="true">→</span></a>
+          <button type="button" class="dr-reset" id="drCopy">진단 결과 복사</button>
+          <button type="button" class="dr-reset" id="drReset">다시 진단하기</button>
+        </div>
+        <p class="dr-note">버튼을 누르면 무료 검토 신청서(Google Form)에 진단 결과가 자동으로 채워집니다. 성함·연락처 입력과 제출은 신청서에서 직접 하시면 됩니다.</p>
+        <p class="fine">계산 기준 — 2026년 최저임금 시급 10,320원에 사업주 부담·퇴직금 19.86%를 더한 시간당 12,370원. 자동화 가능 비중은 업무별 보수적 가정(CS·문의 65%, 주문·정산 60%, 문서 60%, SNS·체험단 75%, 고객 DB 70%)의 평균입니다. 패키지 금액은 VAT 별도, AI API 사용료는 고객 명의 계정 실사용입니다. 실제 절감 폭은 상담에서 다시 확인합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 NIGHT ================= -->
 <section class="night" id="night" aria-labelledby="night-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>01</span> 대표가 밤에 하는 일</p>
+      <p class="kicker"><span>02</span> 대표가 밤에 하는 일</p>
       <h2 id="night-title">본업이 끝나면,<br>두 번째 업무가 시작됩니다.</h2>
       <p class="lead">직원을 뽑자니 부담되고, 그냥 두자니 새벽까지 남습니다. 이런 일, 익숙하지 않으신가요.</p>
     </div>
@@ -405,7 +612,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <section class="compare" id="compare" aria-labelledby="compare-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>02</span> 비용 비교</p>
+      <p class="kicker"><span>03</span> 비용 비교</p>
       <h2 id="compare-title">채용 공고를 내기 전에,<br>숫자부터 놓고 봅니다.</h2>
       <p class="lead">직원 한 명의 월급은 월급에서 끝나지 않습니다. 사업주가 내는 4대보험, 퇴직금 적립까지 더한 실제 비용과 AI 자동화를 나란히 놓았습니다.</p>
     </div>
@@ -478,7 +685,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <section id="services" aria-labelledby="services-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>03</span> 해드리는 일</p>
+      <p class="kicker"><span>04</span> 해드리는 일</p>
       <h2 id="services-title">반복되는 일부터<br>하나씩 붙입니다.</h2>
       <p class="lead">자주 요청받는 업무 예시입니다. 여섯 개를 한꺼번에 하지 않습니다. 가장 시간을 많이 뺏는 하나부터 시작해서, 잘 돌아가는 걸 확인하고 다음으로 넘어갑니다.</p>
     </div>
@@ -527,7 +734,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <section class="cases" id="cases" aria-labelledby="cases-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>04</span> 실제로 돌아가는 자동화</p>
+      <p class="kicker"><span>05</span> 실제로 돌아가는 자동화</p>
       <h2 id="cases-title">먼저 제 사업에<br>써봤습니다.</h2>
       <p class="lead">패씨LAB은 마술 공연·교육과 콘텐츠·지원사업을 대표 한 명이 운영합니다. 그 운영을 자동화로 버티고 있습니다. 아직 고객사 구축 사례는 쌓는 중이라, 제가 매일 쓰는 것만 사실대로 적었습니다.</p>
     </div>
@@ -562,7 +769,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
   <div class="wrap calc-grid">
     <div>
       <div class="sec-head" style="margin-bottom:0">
-        <p class="kicker"><span>05</span> 계산기</p>
+        <p class="kicker"><span>06</span> 계산기</p>
         <h2 id="calc-title">우리 회사 숫자로<br>직접 계산해 보세요.</h2>
         <p class="lead">직원 한 명의 월급을 움직이면, 직원을 쓸 때와 AI 자동화를 쓸 때의 첫해 비용을 바로 비교해 드립니다.</p>
       </div>
@@ -600,7 +807,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <section id="process" aria-labelledby="process-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>06</span> 진행 순서</p>
+      <p class="kicker"><span>07</span> 진행 순서</p>
       <h2 id="process-title">상담부터 인수까지,<br>보통 2~3주.</h2>
     </div>
     <ol class="process-grid">
@@ -636,7 +843,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span>07</span> 자주 묻는 질문</p>
+      <p class="kicker"><span>08</span> 자주 묻는 질문</p>
       <h2 id="faq-title">계약 전에<br>하는 질문들.</h2>
     </div>
     <div class="faq-list">
@@ -672,6 +879,10 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
         <summary>고객 후기가 없던데, 믿어도 되나요?</summary>
         <div class="a">신규 서비스라 고객 구축 후기는 아직 없습니다. 대신 상담 후 48시간 안에 사장님 업무 하나를 실제로 만들어 보여드립니다. 결과를 보고 계속할지 정하시면 됩니다.</div>
       </details>
+      <details>
+        <summary>무료 진단 숫자는 어떻게 계산하나요?</summary>
+        <div class="a">선택한 반복업무의 월 총 투입 시간에 업무별 자동화 가능 비중(CS·문의 65%, 주문·정산 60%, 문서 60%, SNS·체험단 75%, 고객 DB 70%)을 곱해 절감 시간을 계산합니다. 금액은 2026년 최저임금 시급 10,320원에 사업주 부담·퇴직금 19.86%를 더한 시간당 12,370원으로 환산한 보수적 숫자입니다. 실제 절감 폭은 상담에서 다시 확인합니다.</div>
+      </details>
     </div>
   </div>
 </section>
@@ -679,7 +890,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
 <!-- ================= 08 CONTACT ================= -->
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <p class="kicker"><span>08</span> 문의</p>
+    <p class="kicker"><span>09</span> 문의</p>
     <h2 id="contact-title">무료로 내 업무 하나<br>검토받기.</h2>
     <p class="lead">지금 가장 시간을 많이 뺏는 반복 업무 하나만 알려주세요. 30분 상담으로 자동화가 가능한지, 얼마면 되는지 숫자로 답해 드립니다.</p>
     <div class="contact-actions">
@@ -688,7 +899,7 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
       <a class="btn btn-line" href="sms:01082740334">문자 보내기</a>
       <a class="btn btn-line" href="mailto:fashimade@naver.com">메일 보내기</a>
     </div>
-    <p class="contact-note">폼에는 세 가지만 묻습니다 — 어떻게 불러드릴지, 연락처, 가장 반복되는 업무 하나. 확인하는 대로 순서대로 답장드립니다. 메일은 fashimade@naver.com입니다.</p>
+    <p class="contact-note">폼에는 어떻게 불러드릴지, 연락처, 가장 반복되는 업무 하나와 하루 소요 시간을 묻습니다. 확인하는 대로 순서대로 답장드립니다. 아직 진단 전이라면 위 <a href="#diagnose" style="text-decoration:underline;text-underline-offset:3px">1분 무료 진단</a>부터 하셔도 됩니다 — 결과가 신청서에 자동으로 채워집니다. 메일은 fashimade@naver.com입니다.</p>
     <div class="contact-info">
       <p><strong>패씨LAB</strong> · 대표 이재호 · 사업자등록번호 429-23-01820</p>
       <p>인천광역시 검단구 고산후로95번길 28, 풍산프라자 5층 503-9호</p>
@@ -744,6 +955,184 @@ input[type="range"]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;b
   }
   wage.addEventListener('input', render);
   render();
+})();
+</script>
+<script>
+(function(){
+  var box = document.getElementById('diagBox');
+  if(!box) return;
+  var steps = Array.prototype.slice.call(box.querySelectorAll('.diag-step'));
+  var result = document.getElementById('diagResult');
+  var prog = Array.prototype.slice.call(box.querySelectorAll('.diag-prog i'));
+  var stepLabel = document.getElementById('diagStepLabel');
+  var next2 = document.getElementById('diagNext2');
+  var next3 = document.getElementById('diagNext3');
+  var taskCount = document.getElementById('diagTaskCount');
+  var LABELS = ['업종','반복업무','투입 인원·시간'];
+  var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSd9ZyD8atZYLKuQ9jNUyXZF4JFSNT5Oijj3bscZcRc-Y0d3xg/viewform';
+  var E_TASK = '675538246', E_TIME = '780839350';
+  var TASK_RATE = {cs:0.65, order:0.60, doc:0.60, sns:0.75, db:0.70};
+  var TASK_NAME = {cs:'CS·문의 응대', order:'주문·송장·정산', doc:'문서·견적서·보고서', sns:'SNS·블로그·체험단 마케팅', db:'고객 DB 관리'};
+  var TASK_ITEM = {cs:'문의 응대 초안 + 리드 DB 자동 정리', order:'주문 취합 → 송장·정산 시트 자동화', doc:'견적서·제안서·보고서 초안 생성', sns:'블로그·쇼츠·스레드 예약 발행 + 체험단 신청 정리', db:'고객 DB 정리 + 예약 리마인드·후기 요청'};
+  var IND_NAME = {retail:'쇼핑몰·유통', edu:'학원·교육', beauty:'병원·뷰티', mfg:'제조·서비스', solo:'1인·소기업'};
+  var IND_FIRST = {retail:'주문 취합 → 송장·정산 자동화부터', edu:'학부모 문의 응대 초안 + 리드 DB부터', beauty:'예약 확인·리마인드·후기 요청부터', mfg:'견적서·제안서 초안 생성부터', solo:'문의 정리·답장 초안부터'};
+  var HOURS = {h3:3, h75:7.5, h15:15, h30:30, h45:45};
+  var HOUR_LABEL = {h3:'월 5시간 미만', h75:'월 5~10시간', h15:'월 10~20시간', h30:'월 20~40시간', h45:'월 40시간 이상'};
+  var HOURLY = Math.round(10320 * 1.1986); /* 12,370원 */
+  var PKG = {
+    lite: {name:'라이트', setup:50, monthly:33},
+    std:  {name:'스탠다드', setup:75, monthly:44},
+    full: {name:'풀케어', setup:100, monthly:55}
+  };
+  var summaryText = '';
+  var current = 1;
+
+  function vals(name){
+    return Array.prototype.slice.call(box.querySelectorAll('input[name="' + name + '"]:checked')).map(function(i){ return i.value; });
+  }
+  function fmtNum(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function fmtHours(n){ return String(Math.round(n * 10) / 10); }
+  function wonMan(man){
+    if(man >= 1000) return fmtNum(man);
+    return String(Math.round(man * 10) / 10);
+  }
+  function refresh(){
+    var t = vals('task');
+    next2.disabled = t.length === 0;
+    taskCount.textContent = t.length ? '(' + t.length + '개 선택)' : '';
+    next3.disabled = !(vals('people').length && vals('hours').length);
+  }
+  function setStep(n){
+    current = n;
+    steps.forEach(function(s){ s.hidden = Number(s.getAttribute('data-step')) !== n; });
+    result.hidden = true;
+    stepLabel.textContent = 'STEP ' + n + ' / 3 · ' + LABELS[n - 1];
+    prog.forEach(function(p, i){ p.className = i < n ? 'on' : ''; });
+    var q = steps[n - 1].querySelector('.diag-q');
+    if(q){ q.setAttribute('tabindex', '-1'); try{ q.focus({preventScroll:true}); }catch(e){} }
+  }
+  function advanceFromIndustry(){
+    if(current !== 1) return;
+    if(vals('industry').length) setStep(2);
+  }
+  box.addEventListener('change', function(){ refresh(); });
+  box.addEventListener('click', function(e){
+    var t = e.target;
+    if(t && t.name === 'industry' && current === 1){ setTimeout(advanceFromIndustry, 160); }
+  });
+  Array.prototype.slice.call(box.querySelectorAll('.diag-back')).forEach(function(b){
+    b.addEventListener('click', function(){ if(current > 1){ setStep(current - 1); refresh(); } });
+  });
+  next2.addEventListener('click', function(){ if(vals('task').length){ setStep(3); refresh(); } });
+  next3.addEventListener('click', function(){ if(vals('people').length && vals('hours').length) showResult(); });
+
+  function showResult(){
+    var ind = vals('industry')[0] || 'solo';
+    var tasks = vals('task');
+    var ppl = Number(vals('people')[0]);
+    var hk = vals('hours')[0];
+    var per = HOURS[hk];
+    var totalHours = ppl * per;
+    var rateSum = 0;
+    tasks.forEach(function(k){ rateSum += TASK_RATE[k]; });
+    var rate = tasks.length ? rateSum / tasks.length : 0.6;
+    var saveHours = Math.round(totalHours * rate);
+    var monthWon = saveHours * HOURLY / 10000; /* 만 원 */
+    var yearWon = monthWon * 12;
+    var pkg = (tasks.length >= 3 || totalHours >= 60) ? PKG.full : ((tasks.length >= 2 || totalHours >= 20) ? PKG.std : PKG.lite);
+    var taskNames = tasks.map(function(k){ return TASK_NAME[k]; });
+
+    document.getElementById('drCond').textContent = IND_NAME[ind] + ' · ' + taskNames.join(', ') + ' · ' + ppl + '명 × 1인당 ' + HOUR_LABEL[hk];
+    document.getElementById('drTitleHours').textContent = saveHours + '시간';
+    document.getElementById('drTitleWon').textContent = '약 ' + wonMan(yearWon) + '만 원';
+    document.getElementById('drInput').textContent = fmtHours(totalHours) + '시간';
+    document.getElementById('drInputSub').textContent = ppl + '명 × 1인당 ' + HOUR_LABEL[hk];
+    document.getElementById('drSaveHours').textContent = saveHours + '시간';
+    document.getElementById('drRateSub').textContent = '자동화 가능 비중 평균 ' + Math.round(rate * 100) + '% 적용';
+    document.getElementById('drMonthWon').textContent = wonMan(monthWon) + '만 원';
+    document.getElementById('drWonSub').textContent = '월 기준 · 연 약 ' + wonMan(yearWon) + '만 원 · 시간당 ' + fmtNum(HOURLY) + '원';
+    document.getElementById('drPkgName').textContent = pkg.name;
+    document.getElementById('drPkgSub').textContent = '세팅 ' + pkg.setup + '만 원 + 월 ' + pkg.monthly + '만 원 · VAT 별도';
+
+    var ul = document.getElementById('drItems');
+    ul.innerHTML = '';
+    tasks.forEach(function(k){
+      var li = document.createElement('li');
+      li.textContent = TASK_ITEM[k];
+      ul.appendChild(li);
+    });
+    var li2 = document.createElement('li');
+    li2.textContent = '매일 자동 실행 점검 · 오류 대응 · 월 1회 개선';
+    ul.appendChild(li2);
+    document.getElementById('drFirst').textContent = '먼저 붙일 업무 — ' + IND_FIRST[ind] + ' (상담에서 확정)';
+
+    var net = monthWon - pkg.monthly;
+    var netBox = document.getElementById('drNet');
+    if(net > 0){
+      var payback = Math.ceil(pkg.setup / net);
+      netBox.className = 'dr-net';
+      netBox.innerHTML = '월 유지보수 <strong>' + pkg.monthly + '만 원</strong>을 빼면 월 약 <strong>' + wonMan(net) + '만 원</strong> 순절감. 세팅비 ' + pkg.setup + '만 원은 약 <strong>' + payback + '개월</strong>이면 회수됩니다.';
+    } else {
+      netBox.className = 'dr-net warn';
+      netBox.innerHTML = '지금 조건의 월 절감액(약 ' + wonMan(monthWon) + '만 원)은 추천 패키지 월 유지보수(' + pkg.monthly + '만 원)보다 작습니다. 이 업무 하나만으로는 비용을 넘기 어려우니 <strong>반복업무를 더 묶거나</strong> 상담에서 범위를 다시 잡는 편이 낫습니다. 대표님 본인이 처리 중인 일이라면 되찾는 시간의 가치도 함께 보세요.';
+    }
+
+    var perDayMin = per * 60 / 22;
+    var timeOpt = perDayMin < 15 ? '10분 이내' : (perDayMin < 45 ? '30분 정도' : (perDayMin < 90 ? '1시간 정도' : '2시간 이상'));
+    summaryText = [
+      '[1분 무료 진단 결과]',
+      '업종: ' + IND_NAME[ind],
+      '반복업무: ' + taskNames.join(', '),
+      '투입: ' + ppl + '명 × 1인당 ' + HOUR_LABEL[hk] + ' = 월 ' + fmtHours(totalHours) + '시간',
+      '예상 절감: 월 ' + saveHours + '시간 · 월 약 ' + wonMan(monthWon) + '만 원 (연 약 ' + wonMan(yearWon) + '만 원)',
+      '추천 패키지: ' + pkg.name + ' — 세팅 ' + pkg.setup + '만 원 + 월 ' + pkg.monthly + '만 원 (VAT 별도)',
+      '먼저 붙일 업무: ' + IND_FIRST[ind]
+    ].join('\n');
+    var url = FORM + '?usp=pp_url&entry.' + E_TASK + '=' + encodeURIComponent(summaryText) + '&entry.' + E_TIME + '=' + encodeURIComponent(timeOpt);
+    var link = document.getElementById('drForm');
+    link.href = url;
+    link.setAttribute('data-time-opt', timeOpt);
+
+    steps.forEach(function(s){ s.hidden = true; });
+    result.hidden = false;
+    stepLabel.textContent = '진단 결과';
+    prog.forEach(function(p){ p.className = 'on'; });
+    try{ box.scrollIntoView({behavior:'smooth', block:'start'}); }catch(e){ box.scrollIntoView(); }
+    var title = document.getElementById('drTitle');
+    try{ title.focus({preventScroll:true}); }catch(e){}
+  }
+
+  var copyBtn = document.getElementById('drCopy');
+  copyBtn.addEventListener('click', function(){
+    if(!summaryText) return;
+    var done = function(){
+      copyBtn.textContent = '복사됨';
+      setTimeout(function(){ copyBtn.textContent = '진단 결과 복사'; }, 1600);
+    };
+    var fallback = function(){
+      var ta = document.createElement('textarea');
+      ta.value = summaryText;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(summaryText).then(done, fallback); }
+    else fallback();
+  });
+
+  document.getElementById('drReset').addEventListener('click', function(){
+    Array.prototype.slice.call(box.querySelectorAll('input')).forEach(function(i){ i.checked = false; });
+    summaryText = '';
+    refresh();
+    setStep(1);
+    try{ box.scrollIntoView({behavior:'smooth', block:'start'}); }catch(e){}
+  });
+
+  refresh();
 })();
 </script>
 </body>
